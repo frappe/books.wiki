@@ -39,8 +39,6 @@ Frappe Accounting is a simple JS based software designed for business owners to 
 
 ![image](https://user-images.githubusercontent.com/9355208/46093951-551e2080-c1d6-11e8-921a-7798726a3c0b.png)
 
-### Print Formats
-
 ### Reports
 
 #### General Ledger Report
@@ -51,6 +49,3 @@ Frappe Accounting is a simple JS based software designed for business owners to 
 
 ![image](https://user-images.githubusercontent.com/9355208/46094405-77646e00-c1d7-11e8-9c7b-0335b14a7515.png)
 
-
-
-980 x 580
