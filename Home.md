@@ -49,7 +49,7 @@ Frappe Accounting is a simple JS based software designed for business owners to 
 
 #### Sales Register
 
-![image](https://user-images.githubusercontent.com/9355208/46094305-32403c00-c1d7-11e8-88c4-e333fc40a4be.png)
+![image](https://user-images.githubusercontent.com/9355208/46094405-77646e00-c1d7-11e8-9c7b-0335b14a7515.png)
 
 
 
