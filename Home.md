@@ -20,5 +20,24 @@ Frappe Accounting is a simple JS based software designed for business owners to 
 
 ![image](https://user-images.githubusercontent.com/9355208/46093040-f22b8a00-c1d3-11e8-9e4f-6dee58c36804.png)
 
+![image](https://user-images.githubusercontent.com/9355208/46093618-6adf1600-c1d5-11e8-9a1d-2dd5b67f9f6e.png)
+
+
+### Payments
+
+![image](https://user-images.githubusercontent.com/9355208/46093574-50a53800-c1d5-11e8-9c2a-6fefd4dee814.png)
+
+### Party Management
+
+![image](https://user-images.githubusercontent.com/9355208/46093738-bd203700-c1d5-11e8-932a-5d1e137d7db7.png)
+
+### Item
+
+![image](https://user-images.githubusercontent.com/9355208/46093837-125c4880-c1d6-11e8-9c8b-a3b8a3754314.png)
+
+### Taxation
+
+![image](https://user-images.githubusercontent.com/9355208/46093951-551e2080-c1d6-11e8-921a-7798726a3c0b.png)
+
 
 980 x 580
