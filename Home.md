@@ -3,7 +3,7 @@ Simple desktop accounting software for everyone
 
 Frappe Accounting is a simple JS based software designed for business owners to manage their accounting and finances. It works offline, and stores the data in a local file which is portable. It works on all the major operating systems like macOS, Linux and Windows.
 
-### Setting Up
+## Setting Up
 
 When you first launch Frappe Accounting, you are presented with the Setup Wizard. The first slide sets up the folder where you want to store the database file.
 ![image](https://user-images.githubusercontent.com/9355208/46083685-935c1580-c1bf-11e8-8b45-7ab2ecdf7c79.png)
@@ -15,13 +15,13 @@ Third slide sets up the Company information. The Company Name will become the na
 ![image](https://user-images.githubusercontent.com/9355208/46083809-cdc5b280-c1bf-11e8-8f3d-0dd62079c402.png)
 
 
-### Chart of Accounts
+## Chart of Accounts
 
 After completing the setup, you are presented with Chart of Accounts which is bootstrapped for you based on the country you selected in the Setup Wizard.
 
 ![image](https://user-images.githubusercontent.com/9355208/46086723-5b0c0580-c1c6-11e8-8638-fe6223f57b14.png)
 
-### Masters
+## Masters
 
 You can manage your Master Data like Item, Party and Taxes from the sidebar. Click on the sidebar link to go to the list view.
 
