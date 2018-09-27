@@ -11,7 +11,7 @@ When you first launch Frappe Accounting, you are presented with the Setup Wizard
 The second slide sets up the country you are based in.
 ![image](https://user-images.githubusercontent.com/9355208/46083725-aa026c80-c1bf-11e8-98e3-0aa0ebc87166.png)
 
-This slide sets up Company information. The company name will become the name of your database file. For e.g `tennisMart.db` which will be stored in the folder you selected above.
+The third slide sets up Company information. The company name will become the name of your database file. For e.g `tennisMart.db` which will be stored in the folder you selected above.
 ![image](https://user-images.githubusercontent.com/9355208/46083809-cdc5b280-c1bf-11e8-8f3d-0dd62079c402.png)
 
 
