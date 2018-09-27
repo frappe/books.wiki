@@ -49,6 +49,8 @@ You also need to set the Income Account, where your income will be booked for th
 In Frappe Accounting, Taxes is managed via templates. A Tax contains a list of Tax Detail which contain Tax Account and Rate. You can create different Taxes for your Items and set them in the Item Master.
 ![image](https://user-images.githubusercontent.com/9355208/46093951-551e2080-c1d6-11e8-921a-7798726a3c0b.png)
 
+##Transactions
+
 ### Invoicing
 
 An Invoice is a bill that you send to your customers, against which the customer processes the payment. When you submit an Invoice, income is booked against the Customer Account.
@@ -65,7 +67,7 @@ After you submit the Invoice, you can view the Print. You can convert this to PD
 To capture a Payment from a Customer, you create a Payment. You can find the Make Payment button in the Actions dropdown of a submitted Invoice. Most of the information is fetched from the Invoice. You only need to set the Payment Account. In this case, it is set to Cash.
 ![image](https://user-images.githubusercontent.com/9355208/46093574-50a53800-c1d5-11e8-9c2a-6fefd4dee814.png)
 
-### Reports
+## Reports
 
 #### General Ledger Report
 
