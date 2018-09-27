@@ -62,7 +62,7 @@ Frappe Accounting applies Tax to each Item separately and then clubs them togeth
 After you submit the Invoice, you can view the Print. You can convert this to PDF and send it to your Customer.
 ![image](https://user-images.githubusercontent.com/9355208/46093618-6adf1600-c1d5-11e8-9a1d-2dd5b67f9f6e.png)
 
-You can also view all the Ledger Entries for a particular submitted invoice by clicking on 'Ledger Entries' in Actions drop-down. 
+You can also view all the Ledger Entries for a particular submitted invoice by clicking on `Ledger Entries` in Actions drop-down. 
 
 ### Payments
 
