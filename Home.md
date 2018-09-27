@@ -62,6 +62,8 @@ Frappe Accounting applies Tax to each Item separately and then clubs them togeth
 After you submit the Invoice, you can view the Print. You can convert this to PDF and send it to your Customer.
 ![image](https://user-images.githubusercontent.com/9355208/46093618-6adf1600-c1d5-11e8-9a1d-2dd5b67f9f6e.png)
 
+You can also view all the Ledger Entries for a particular invoice that is submitted by clicking on 'Ledger Entries' in Actions drop-down. 
+
 ### Payments
 
 To capture a Payment from a Customer, you create a Payment. You can find the Make Payment button in the Actions dropdown of a submitted Invoice. Most of the information is fetched from the Invoice. You only need to set the Payment Account. In this case, it is set to Cash.
