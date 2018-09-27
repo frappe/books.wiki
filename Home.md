@@ -49,7 +49,7 @@ You also need to set the Income Account, where your income will be booked for th
 In Frappe Accounting, Taxes is managed via templates. A Tax contains a list of Tax Detail which contain Tax Account and Rate. You can create different Taxes for your Items and set them in the Item Master.
 ![image](https://user-images.githubusercontent.com/9355208/46093951-551e2080-c1d6-11e8-921a-7798726a3c0b.png)
 
-##Transactions
+## Transactions
 
 ### Invoicing
 
