@@ -6,7 +6,7 @@ To contribute translations, you will:
 2. Need a GitHub account to share your contributions: [ref](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account).
 3. Create a Pull Request once you have made the updates: [ref](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork).
 
-There are two parts to translations.
+There are two parts to translations:
 1. Ensuring that the translate function is being called on the string.
 2. Ensuring that the translated string is available.
 
