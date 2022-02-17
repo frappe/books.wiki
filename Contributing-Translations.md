@@ -1,5 +1,3 @@
-# Contributing Translations
-
 If you want to use Frappe Books in a different language and would like to
 contribute to adding support for this language please read this.
 
