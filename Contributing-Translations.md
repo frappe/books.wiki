@@ -132,6 +132,11 @@ you'll find that your strings have been translated.
 
 Now you just have to create a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork). Once your pull request has been merged, your installed version of Frappe Books will receive the updated files. You don't have to wait for a release.
 
+
+
+***
+
+
 ## *Don't*s of using `t`
 
 Do not nest translations strings
