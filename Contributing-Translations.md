@@ -39,7 +39,7 @@ const interpolatedString = t`Are you sure you want to cancel ${doctype} ${name}?
 ```
 
 If the string in question is not being translated, first search for the string,
-you will find some normal string:
+you will find some normal string such as this:
 
 ```javascript
 const someString = 'Make a payment?';
@@ -65,16 +65,16 @@ as `.csv` files.
 ### Generating the Language File
 
 If you want to generate a new file for your translations then run the following
-commmand:
+command:
 
 ```bash
-yarn scripts:translate -l [language_code]
+yarn script:translate -l [language_code]
 ```
 
-Example if you want to generate a file for Russian:
+For example, if you want to generate a file for Russian:
 
 ```bash
-yarn scripts:translate -l ru
+yarn script:translate -l ru
 ```
 
 Here `ru` is the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code for Russian.
@@ -83,8 +83,7 @@ If there are locale-wise variations in your language, you can also use locale co
 
 ### Adding Translations
 
-In the translation file each line will have a different translation, example
-line:
+In the translation file, each line will have a different translation, example line:
 ```
 `${0} ${1} already exists.`,
 ```
@@ -94,8 +93,8 @@ You will have to add the translation after the comma, example for French:
 `${0} ${1} already exists.`,`${0} ${1} existe d√©j√†.`
 ```
 
-The `${0}` and `${1}` are variables which will be inserted when the app is
-running. You can switch the indices depending on the grammmar of your language.
+The `${0}` and `${1}` are variables that will be inserted when the app is
+running. You can switch the indices depending on the grammar of your language.
 
 _Note: don't forget to wrap the translated strings in backticks like so: \`string\`_
 
@@ -104,10 +103,10 @@ Once you add the file you will have to update [src/languageCodeMap.js](https://g
 
 ### Updating the Language File
 
-If you have passed new strings throught the translate funciton and would like to add the translations for them, for your language, you will have to re-run the script:
+If you have passed new strings through the translate function and would like to add the translations for them, for your language, you will have to re-run the script:
 
 ```bash
-yarn scripts:translate -l ru
+yarn script:translate -l ru
 ```
 
 This will add the missing lines to `ru.csv` (replace `ru` with your language's
@@ -118,12 +117,12 @@ _Note: running the script without the -l flag will update all the files._
 For more info on the script you can run:
 
 ```bash
-yarn scripts:translate -h
+yarn script:translate -h
 ```
 
 ## I have updated the file, now what?
 
-If you have executed all the earlier steps correctly and have setup a develop
+If you have executed all the earlier steps correctly and have set up a develop
 instance, on running
 ```
 yarn electron:serve
