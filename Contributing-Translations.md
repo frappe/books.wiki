@@ -120,6 +120,13 @@ For more info on the script you can run:
 yarn script:translate -h
 ```
 
+### Editing the Translations
+
+You can import the translations to [google sheets](https://sheets.new/), edit them and export them as CSV.
+- [Importing into Sheets](https://support.google.com/docs/answer/40608)
+- [Exporting from Sheets](https://support.google.com/docs/answer/49114)
+
+
 ## I have updated the file, now what?
 
 If you have executed all the earlier steps correctly and have set up a develop
