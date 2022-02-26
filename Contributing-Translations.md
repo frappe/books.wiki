@@ -171,3 +171,6 @@ t`This is a wrapped string. This is allowed
   because long lines suck. You can also
   insert ${variables} like normal.`
 ```
+---
+
+Shameless blog plug: [Enabling Translations](https://frappebooks.com/tech/enabling_translations)
