@@ -1,9 +1,9 @@
 Since Frappe Books is a Desktop app, there is no way for us to know whether
 anyone is using it.
 
-The indicator is the installer download count from Github's APIs.
-This, as you can imagine, is not very useful as someone could just download and
-delete the installer.
+The only indicator we have is the installer download count from Github's APIs.
+This is not very useful as someone could just download and delete the installer
+and the counter would increment.
 
 Because of this, and to increase motivation in developing Frappe Books, we have
 decided to add anonymized opt-in telemetry.
