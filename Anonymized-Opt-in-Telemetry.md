@@ -6,9 +6,9 @@ This, as you can imagine, is not very useful as someone could just download and
 delete the installer.
 
 Because of this, and to increase motivation in developing Frappe Books, we have
-decided to add anonymized, opt-in telemetry.
+decided to add anonymized opt-in telemetry.
 
-## What is Anonymized, Opt-in Telemetry?
+## What is Anonymized Opt-in Telemetry?
 
 Let's break it down:
 
