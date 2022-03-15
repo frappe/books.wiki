@@ -69,7 +69,8 @@ Since `more` is ambiguous, you can:
 
 Here's a [reference to the full `telemetry/types.ts` file](https://github.com/frappe/books/blob/master/src/telemetry/types.ts).
 
-## Telemetry Options
+## Telemetry Settings
+The telemetry settings are under _Setup > Settings > System_
 
 Since some may not be comfortable with detailed usage tracking using `timeline` and
 `counts`, there are three options for the telemetry setting.
