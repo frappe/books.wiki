@@ -16,7 +16,7 @@ Let's break it down:
   regarding how Frappe Books is used is sent to our server.
 - **Anonymized** means that no personal details are added to this data, i.e. by
   looking at it there is no way for us to know who you are or where exactly you are.
-- **Opt-in** means that it will be collected only if you give us permission
+- **Opt-in** means that the data will be collected only if you give us permission
   to do so.
 
 ## When and how is the data collected?
