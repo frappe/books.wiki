@@ -68,6 +68,7 @@ Since `more` is ambiguous, you can:
   third parameter is `more`.
 
 Here's a [reference to the full `telemetry/types.ts` file](https://github.com/frappe/books/blob/master/src/telemetry/types.ts).
+And here's the [telemetry source code](https://github.com/frappe/books/tree/master/src/telemetry).
 
 ## Telemetry Settings
 The telemetry settings are under _Setup > Settings > System_
