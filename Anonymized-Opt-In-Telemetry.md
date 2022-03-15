@@ -84,7 +84,7 @@ Since some may not be comfortable with detailed usage tracking using `timeline` 
 _Note: switching on Telemetry also enables automatic error reporting, which means that if an unexpected error is_
 _thrown then a report regarding it will be sent to our servers. So you'll be helping us twofold!_
 
-## Example Telemetry Object
+## Example Telemetry Data
 
 <details>
 <summary><code>[show/hide]</code></summary>
