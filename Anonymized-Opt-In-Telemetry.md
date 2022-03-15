@@ -64,10 +64,10 @@ name or company name or some other personal information.
 Since `more` is ambiguous, you can:
 
 - Take our word that it doesn't contain personal information.
-- Check the code for assurance. The term to search for is `telemetry.log`, the
+- Check the code for assurance. The term to [search for is `telemetry.log`](https://github.com/frappe/books/search?q=telemetry.log), the
   third parameter is `more`.
 
-Here's a reference to the full `telemetry/types.ts` file.
+Here's a [reference to the full `telemetry/types.ts` file](https://github.com/frappe/books/blob/master/src/telemetry/types.ts).
 
 ## Telemetry Options
 
@@ -80,6 +80,9 @@ Since some may not be comfortable with detailed usage tracking using `timeline` 
    collected.
 3. **Don't Log Anything**: This completely stops telemetry, no data is sent to
    our server, you will be invisible to us.
+
+_Note: switching on Telemetry also enables automatic error reporting, which means that if an unexpected error is_
+_thrown then a report regarding it will be sent to our servers. So you'll be helping us twofold!_
 
 ## Example Telemetry Object
 
