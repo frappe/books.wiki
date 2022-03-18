@@ -40,10 +40,9 @@ interface Telemetry {
   timeline?: InteractionEvent[];     // Sequence of events, see the InteractionEvent interface below
   counts?: Record<string, number>;   // How many entries of certain docs. Eg: { "Payment": 18 }
   errors: Record<string, number>;    // How many times an error occured. Eg: { "NotFoundError": 3 }
-  locale: {
-    country: string;                 // Country set during Setup
-    language: string;                // Selected language.
-  };
+  country: string;                   // Country set during Setup
+  language: string;                  // Selected language.
+  platform: string;                  // "Mac" or "Linux" or "Windows"
   version: string;                   // The app's version. Eg: "v0.3.2.-beta.0"
 }
 
