@@ -85,25 +85,23 @@ If there are locale-wise variations in your language, you can also use locale co
 
 In the translation file, each line will have a different translation, example line:
 ```
-`${0} ${1} already exists.`,
+"${0} ${1} already exists.",,
 ```
 
 You will have to add the translation after the comma, example for French:
 ```
-`${0} ${1} already exists.`,`${0} ${1} existe d√©j√†.`
+"${0} ${1} already exists.","${0} ${1} existe déjà",
 ```
 
 The `${0}` and `${1}` are variables that will be inserted when the app is
 running. You can switch the indices depending on the grammar of your language.
 
-_Note: don't forget to wrap the translated strings in backticks like so: \`string\`_
-
-#### Update `languageCodeMap.js`
-Once you add the file you will have to update [src/languageCodeMap.js](https://github.com/frappe/books/tree/master/src) with the Language and the language code.
+#### Update `languageCodeMap` in `src/utils/language.ts`
+Once you add the file you will have to update `src/utils/language.ts` with the Language and the language code.
 
 ### Updating the Language File
 
-If you have passed new strings through the translate function and would like to add the translations for them, for your language, you will have to re-run the script:
+If you have passed new strings through the translate function and would like to add the translations for them, you will have to re-run the script:
 
 ```bash
 yarn script:translate -l ru
