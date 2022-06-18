@@ -171,4 +171,4 @@ t`This is a wrapped string. This is allowed
 ```
 ---
 
-Shameless blog plug: [Enabling Translations](https://frappebooks.com/tech/enabling_translations)
+Shameless blog plug: [Enabling Translations](https://tech.frappebooks.com/enabling_translations)
