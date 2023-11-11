@@ -23,7 +23,7 @@ these strings may not be passed through this function.
 This is what a translate string looks like:
 
 ```javascript
-import { t } from 'frappe';
+import { t } from 'fyo';
 
 const translatedString = t`This string will be translated.`;
 ```
@@ -33,7 +33,7 @@ Template](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Temp
 translated:
 
 ```javascript
-import { t } from 'frappe';
+import { t } from 'fyo';
 
 const interpolatedString = t`Are you sure you want to cancel ${doctype} ${name}?`;
 ```
@@ -48,7 +48,7 @@ const someString = 'Make a payment?';
 You'll have to change this to:
 
 ```javascript
-import { t } from 'frappe';
+import { t } from 'fyo';
 
 const someString = t`Make a payment?`;
 ```
